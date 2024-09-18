@@ -46,7 +46,7 @@ Open PowerShell as Administrator and run:
 
 `wsl --install`
 
-This command installs WSL and sets WSL2 as the default version.
+* This command installs WSL and sets WSL2 as the default version.
 
 1. Choosing a Linux Distribution:
 After installation, choose a Linux distribution (e.g., Ubuntu) from the Microsoft Store.
