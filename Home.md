@@ -8,6 +8,10 @@ kernel > virtualization > containerization > kubernetes vs docker
 
 chatgpt prompt: Write me a guide I can use to teach students about Windows Virtualization. Include Virtual Box and WSL2. Include reasons as to why it's important 
 
+Write me a guide I can use to teach students about Windows containerization. Include reasons as to why it's important . Also compare kubernetes and docker.
+
+Write me a guide about Windows containerization. Include reasons as to why it's important. Compare docker and kubernetes
+
 
 
 
