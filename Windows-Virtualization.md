@@ -48,10 +48,10 @@ WSL2 is a compatibility layer for running Linux binary executables natively on W
 
 * This command installs WSL and sets WSL2 as the default version.
 
-1. Choosing a Linux Distribution:
+2. Choosing a Linux Distribution:
 * After installation, choose a Linux distribution (e.g., Ubuntu) from the Microsoft Store.
 
-1. Accessing WSL:
+3. Accessing WSL:
 * Open your chosen Linux distribution from the Start Menu.
 
 # Conclusion
