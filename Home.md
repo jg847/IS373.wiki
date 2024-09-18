@@ -4,4 +4,6 @@ Tasks: Describe windows [and mac] virtualization (wsl2/Ubuntu), docker (containe
 
 kernel > virtualization > containerization > kubernetes vs docker
 
+* include graphics
+
 
