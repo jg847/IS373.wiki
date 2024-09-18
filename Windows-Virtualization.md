@@ -35,3 +35,22 @@ Choose the installation media (ISO file) for the operating system you want to in
 Adjust settings like network configuration, shared folders, and display settings as needed.
 Explore VirtualBox settings to optimize performance (e.g., enabling hardware virtualization).
 
+# What is WSL2?
+WSL2 is a compatibility layer for running Linux binary executables natively on Windows 10 and later. It enables users to run a full Linux kernel alongside their Windows installation.
+
+# Setting Up WSL2
+
+1. Installation:
+Ensure Windows is updated (Windows 10 version 2004 and higher).
+Open PowerShell as Administrator and run:
+`wsl --install`
+This command installs WSL and sets WSL2 as the default version.
+
+1. Choosing a Linux Distribution:
+After installation, choose a Linux distribution (e.g., Ubuntu) from the Microsoft Store.
+
+1. Accessing WSL:
+Open your chosen Linux distribution from the Start Menu.
+
+# Conclusion
+Virtualization is a critical skill in today's tech landscape. By understanding tools like VirtualBox and WSL2, students can enhance their development, testing, and operational skills, preparing them for future careers in IT and software development.
