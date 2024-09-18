@@ -21,19 +21,19 @@ VirtualBox is an open-source virtualization software developed by Oracle. It all
 Installation:
 
 1. Download VirtualBox from the [official website](https://www.virtualbox.org/).
-Follow the installation instructions for your operating system.
+* Follow the installation instructions for your operating system.
 
 1. Creating a Virtual Machine:
-Open VirtualBox and click on “New.”
-Follow the wizard to configure the VM (choose OS type, allocate RAM, create a virtual hard disk, etc.).
+* Open VirtualBox and click on “New.”
+* Follow the wizard to configure the VM (choose OS type, allocate RAM, create a virtual hard disk, etc.).
 
 1. Installing an Operating System:
-After creating the VM, select it and click “Start.”
-Choose the installation media (ISO file) for the operating system you want to install.
+* After creating the VM, select it and click “Start.”
+* Choose the installation media (ISO file) for the operating system you want to install.
 
 1. Basic Configuration:
-Adjust settings like network configuration, shared folders, and display settings as needed.
-Explore VirtualBox settings to optimize performance (e.g., enabling hardware virtualization).
+* Adjust settings like network configuration, shared folders, and display settings as needed.
+* Explore VirtualBox settings to optimize performance (e.g., enabling hardware virtualization).
 
 # What is WSL2?
 WSL2 is a compatibility layer for running Linux binary executables natively on Windows 10 and later. It enables users to run a full Linux kernel alongside their Windows installation.
