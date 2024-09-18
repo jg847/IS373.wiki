@@ -43,7 +43,9 @@ WSL2 is a compatibility layer for running Linux binary executables natively on W
 1. Installation:
 Ensure Windows is updated (Windows 10 version 2004 and higher).
 Open PowerShell as Administrator and run:
+
 `wsl --install`
+
 This command installs WSL and sets WSL2 as the default version.
 
 1. Choosing a Linux Distribution:
