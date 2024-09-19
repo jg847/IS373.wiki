@@ -1,3 +1,0 @@
-Docker (Containerization)
-
-Kernel
