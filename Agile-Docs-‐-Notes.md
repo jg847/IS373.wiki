@@ -40,6 +40,22 @@ To capture specific user needs and help teams understand user requirements
 Used in Agile methodologies to guide development and ensure user needs are met
 
 ***
+# Acceptance Criteria
+Specific conditions or requirements that a product o feature must meet to be considered complete and acceptable by users. They provide clear guidelines on what needs to be accomplished 
+### Purpose
+* Ensure that all team members and users have a mutual understanding of what needs to be done for a user story or task
+* Clearly defines what is included or excluded from user stories
+* Provides a basis for testing features or functionality. Allows teams to verify what meets user requirements and needs.
+### Characteristics
+* Clarity: Articulates what requirements are needed for acceptance
+* Measurability: Allows criteria to be measurable for objective evaluation
+* Testable: Must be able to be tested to determine if the criteria was met
+* Outcome: Should be relevant to the user story or task. Criteria must be achievable 
+### Format
+Written in simple list format directly related to the user story 
+
+***
+
 
 # Relationship
 ### Hierarchy
