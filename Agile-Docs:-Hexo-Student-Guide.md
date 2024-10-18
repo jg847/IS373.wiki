@@ -6,7 +6,7 @@ Develop a Hexo site to create a survival guide to help students learn about comp
 ### Acceptance Criteria 
 * Homepage URL is correct (https://jg847.github.io/is373hexo/)
 * Page contains correct title ("Student Guide")
-* Table of Contents link is under Recent Posts
+* Post links work under Archives
 
 # 1.1.0 Epic 1: Table of Contents
 As a student, I want the Table of Contents page to be the first I see, so I can view what material is being shown and navigate
@@ -16,18 +16,14 @@ As a student, I want to be able to view the table of contents page, so I view wh
 ### Acceptance Criteria
 * Post title is correct ("Table of Contents")
 
-## 1.1.2 User Story 2
-As a student, I want to access the pages in the Table Of Contents, so I can navigate to what page I need
-### Acceptance Criteria
-* Navigation links work for every article
-
 # 1.2.0 Epic 2: Kernel
 As a student, I want the Kernel page to work, so I can view the material and navigate to the next article
 
 ## 1.2.1 User Story 1
-As a student, I want to access the kernel page from table of contents, so I can understand what a kernel is
+As a student, I want to view kernel page, so I can understand what a kernel is
 ### Acceptance Criteria
-* Kernel link works in Table of Contents
+* Article has correct title ("Kernel")
+* Article has heading ("What is a Kernel?")
 
 ## 1.2.2 User Story 2
 As a student, I want to be able to go back to table of contents or forward to the next article, so I can easily navigate through
@@ -40,9 +36,10 @@ As a student, I want to be able to go back to table of contents or forward to th
 As a student, I want the Virtualization page to work, so I can understand why it's useful and navigate to the next article
 
 ## 1.3.1 User Story 1: 
-As a student, I want to access the virtualization page from table of contents, so I can learn why virtualization is necessary
+As a student, I want to view the virtualization page, so I can learn why virtualization is necessary
 ### Acceptance Criteria
-* Virtualization link works in Table of Contents
+* Virtualization article has correct title ("Virtualization")
+* Has heading ("What is Virtualization?")
 
 ## 1.3.2 User Story 2:
 As a student, I want to be able to go back to the previous article or forward to the next article, so I can easily navigate through
@@ -55,9 +52,10 @@ As a student, I want to be able to go back to the previous article or forward to
 As a student, I want the WSL2 page to work, so I can understand how to use it and navigate to the next article
 
 ## 1.4.1 User Story 1:
-As a student, I want to access the WSL2 page from the Table of Contents, so I can learn how to set up WSL2 and why it's useful
+As a student, I want to view the WSL2 page, so I can learn how to set up WSL2 and why it's useful
 ### Acceptance Criteria
-* * WSL2 link works in Table of Contents
+* WSL2 article has correct title ("WSL2")
+* Has heading ("What is WSL2?")
 
 ## 1.4.2 User Story 2:
 As a student, I want to be able to go back to the previous article or forward to the next article, so I can easily navigate through
@@ -70,9 +68,10 @@ As a student, I want to be able to go back to the previous article or forward to
 As a student, I want the VirtualBox page to work, so I can understand why it's useful and navigate to the next article
 
 ## 1.5.1 User Story 1: 
-As a student, I want to access the VirtualBox page from table of contents, so I can why VirtualBox is useful and how to set it up
+As a student, I want to view the VirtualBox page, so I can why VirtualBox is useful and how to set it up
 ### Acceptance Criteria
-* VirtualBox link works in Table of Contents
+* VirtualBox article has correct title ("VirtualBox")
+* Has heading ("What is VirtualBox?")
 
 ## 1.5.2 User Story 2:
 As a student, I want to be able to go back to the previous article or forward to the next article, so I can easily navigate through
@@ -85,9 +84,10 @@ As a student, I want to be able to go back to the previous article or forward to
 As a student, I want the VirtualBox vs WSL2 page to work, so I can understand the differences between the two and navigate to the next page
 
 ## 1.6.1 User Story 1: 
-As a student, I want to access the VirtualBox vs WSL2 page from table of contents, so I can understand the differences between the two
+As a student, I want to access the VirtualBox vs WSL2 page, so I can understand the differences between the two
 ### Acceptance Criteria
-* wsl2vsvirtualbox link works in Table of Contents
+* Article has correct title ("VirtualBox vs WSL2")
+* Article has heading ("Differences")
 
 ## 1.6.2 User Story 2:
 As a student, I want to be able to go back to the previous article or forward to the next article, so I can easily navigate through
@@ -100,9 +100,10 @@ As a student, I want to be able to go back to the previous article or forward to
 As a student, I want the containerization page to work, so I can understand the what it is and why its useful and navigate to the next article
 
 ## 1.7.1 User Story 1: 
-As a student, I want to access the containerization page from table of contents, so I can understand why software developers use containers
+As a student, I want to access the containerization page, so I can understand why software developers use containers
 ### Acceptance Criteria
-* Containerization link works in Table of Contents
+* Article has correct title ("Containerization")
+* Article has heading ("What are Containers?")
 
 ## 1.7.2 User Story 2:
 As a student, I want to be able to go back to the previous article or forward to the next article, so I can easily navigate through
@@ -115,9 +116,10 @@ As a student, I want to be able to go back to the previous article or forward to
 As a student, I want the Kubernetes vs Docker page to work, so I can understand the difference between the two and navigate to the next article
 
 ## 1.8.1 User Story 1: 
-As a student, I want to access the Kubernetes vs Docker page from table of contents, so I can understand why software developers use the different types of containers
+As a student, I want to access the Kubernetes vs Docker page, so I can understand why software developers use the different types of containers
 ### Acceptance Criteria
-* Kubernetes vs Docker link works in Table of Contents
+* Article has correct title ("Kubernetes vs Docker")
+* Article has heading ("Comparing Kubernetes and Docker")
 
 ## 1.8.2 User Story 2:
 As a student, I want to be able to go back to the previous article or forward to the next article, so I can easily navigate through
@@ -130,6 +132,7 @@ As a student, I want to be able to go back to the previous article or forward to
 As a student, I want the GitHub Actions page to work, so I can understand the reason for its usage and how to set up an action
 
 ## 1.8.1 User Story 1: 
-As a student, I want to access the Kubernetes vs Docker page from table of contents, so I can understand why software developers use GitHub actions
+As a student, I want to access the Kubernetes vs Docker page, so I can understand why software developers use GitHub actions
 ### Acceptance Criteria
-* GitHub Actions link works in Table of Contents
+* Article has correct title ("GitHub Actions")
+* Article has heading ("What are GitHub Actions?")
