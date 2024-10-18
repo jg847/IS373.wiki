@@ -6,6 +6,7 @@ Develop a Hexo site to create a survival guide to help students learn about comp
 ### Acceptance Criteria 
 * Homepage URL is correct (https://jg847.github.io/is373hexo/)
 * Page contains correct title ("Student Guide")
+* Table of Contents link is under Recent Posts
 
 # 1.1.0 Epic 1: Table of Contents
 As a student, I want the Table of Contents page to be the first I see, so I can view what material is being shown and navigate
